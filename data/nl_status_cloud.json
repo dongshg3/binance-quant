@@ -6,69 +6,15 @@
   "where": "GitHub Actions runner",
   "note": "无人值守，每小时两个槽位；不依赖任何人的电脑"
  },
- "updatedAt": "2026-12-12T05:43:09+00:00",
+ "updatedAt": "2026-12-12T08:14:13+00:00",
  "engine": "nlkit-1.0",
  "loop": {
-  "generation": 1332,
-  "nTrials": 7992,
-  "ledgerEntries": 7992,
+  "generation": 1335,
+  "nTrials": 8010,
+  "ledgerEntries": 8010,
   "passedAllGates": 0,
   "startedAt": "2026-10-17T09:10:37+00:00",
   "history": [
-   {
-    "generation": 1321,
-    "at": "2026-12-12T00:55:16+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 1.733,
-    "topSharpe": 1.733,
-    "topIC": 0.0021,
-    "topDSR": 0.0019,
-    "pbo": 0.2857,
-    "promoted": false,
-    "families": [
-     "et",
-     "gated",
-     "mlp"
-    ]
-   },
-   {
-    "generation": 1322,
-    "at": "2026-12-12T00:57:13+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 1.964,
-    "topSharpe": 1.964,
-    "topIC": 0.0012,
-    "topDSR": 0.0031,
-    "pbo": 0.4429,
-    "promoted": false,
-    "families": [
-     "et",
-     "hgb",
-     "mlp",
-     "ridge"
-    ]
-   },
-   {
-    "generation": 1323,
-    "at": "2026-12-12T00:58:44+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 2.735,
-    "topSharpe": 2.735,
-    "topIC": 0.0077,
-    "topDSR": 0.0108,
-    "pbo": 0.0,
-    "promoted": false,
-    "families": [
-     "et",
-     "gated",
-     "hgb",
-     "mlp",
-     "ridge"
-    ]
-   },
    {
     "generation": 1324,
     "at": "2026-12-12T02:58:21+00:00",
@@ -219,6 +165,58 @@
     "topIC": 0.018,
     "topDSR": 0.015,
     "pbo": 0.1,
+    "promoted": false,
+    "families": [
+     "et",
+     "gated",
+     "hgb",
+     "mlp"
+    ]
+   },
+   {
+    "generation": 1333,
+    "at": "2026-12-12T08:11:51+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 3.663,
+    "topSharpe": 3.663,
+    "topIC": 0.0037,
+    "topDSR": 0.0383,
+    "pbo": 0.0429,
+    "promoted": false,
+    "families": [
+     "gated",
+     "hgb",
+     "mlp"
+    ]
+   },
+   {
+    "generation": 1334,
+    "at": "2026-12-12T08:12:51+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 0.966,
+    "topSharpe": 0.966,
+    "topIC": 0.0154,
+    "topDSR": 0.0005,
+    "pbo": 0.0,
+    "promoted": false,
+    "families": [
+     "et",
+     "gated",
+     "hgb"
+    ]
+   },
+   {
+    "generation": 1335,
+    "at": "2026-12-12T08:14:12+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 3.72,
+    "topSharpe": 3.72,
+    "topIC": -0.0097,
+    "topDSR": 0.011,
+    "pbo": 0.3429,
     "promoted": false,
     "families": [
      "et",
