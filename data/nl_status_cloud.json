@@ -6,65 +6,15 @@
   "where": "GitHub Actions runner",
   "note": "无人值守，每小时两个槽位；不依赖任何人的电脑"
  },
- "updatedAt": "2026-12-15T17:01:53+00:00",
+ "updatedAt": "2026-12-16T08:00:57+00:00",
  "engine": "nlkit-1.0",
  "loop": {
-  "generation": 1383,
-  "nTrials": 8298,
-  "ledgerEntries": 8298,
+  "generation": 1386,
+  "nTrials": 8316,
+  "ledgerEntries": 8316,
   "passedAllGates": 0,
   "startedAt": "2026-10-17T09:10:37+00:00",
   "history": [
-   {
-    "generation": 1372,
-    "at": "2026-12-13T14:58:07+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 1.497,
-    "topSharpe": 1.497,
-    "topIC": -0.0001,
-    "topDSR": 0.0013,
-    "pbo": 0.8857,
-    "promoted": false,
-    "families": [
-     "gated",
-     "hgb",
-     "mlp"
-    ]
-   },
-   {
-    "generation": 1373,
-    "at": "2026-12-13T14:58:52+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": -0.052,
-    "topSharpe": -0.052,
-    "topIC": 0.0153,
-    "topDSR": 0.0001,
-    "pbo": 0.8429,
-    "promoted": false,
-    "families": [
-     "hgb"
-    ]
-   },
-   {
-    "generation": 1374,
-    "at": "2026-12-13T14:59:41+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 0.187,
-    "topSharpe": 0.187,
-    "topIC": 0.0075,
-    "topDSR": 0.0001,
-    "pbo": 0.6143,
-    "promoted": false,
-    "families": [
-     "et",
-     "gated",
-     "mlp",
-     "ridge"
-    ]
-   },
    {
     "generation": 1375,
     "at": "2026-12-14T05:34:56+00:00",
@@ -218,6 +168,56 @@
     "families": [
      "et",
      "gated",
+     "hgb",
+     "mlp"
+    ]
+   },
+   {
+    "generation": 1384,
+    "at": "2026-12-16T07:58:39+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 1.244,
+    "topSharpe": 1.244,
+    "topIC": 0.0088,
+    "topDSR": 0.0008,
+    "pbo": 0.1714,
+    "promoted": false,
+    "families": [
+     "gated",
+     "hgb"
+    ]
+   },
+   {
+    "generation": 1385,
+    "at": "2026-12-16T07:59:36+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 2.15,
+    "topSharpe": 2.15,
+    "topIC": 0.0129,
+    "topDSR": 0.0043,
+    "pbo": 0.5857,
+    "promoted": false,
+    "families": [
+     "et",
+     "hgb",
+     "ridge"
+    ]
+   },
+   {
+    "generation": 1386,
+    "at": "2026-12-16T08:00:56+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": -0.601,
+    "topSharpe": -0.601,
+    "topIC": 0.002,
+    "topDSR": 0.0,
+    "pbo": 0.6571,
+    "promoted": false,
+    "families": [
+     "et",
      "hgb",
      "mlp"
     ]
