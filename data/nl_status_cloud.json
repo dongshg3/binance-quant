@@ -6,67 +6,15 @@
   "where": "GitHub Actions runner",
   "note": "无人值守，每小时两个槽位；不依赖任何人的电脑"
  },
- "updatedAt": "2026-12-18T19:43:04+00:00",
+ "updatedAt": "2026-12-18T23:38:08+00:00",
  "engine": "nlkit-1.0",
  "loop": {
-  "generation": 1416,
-  "nTrials": 8496,
-  "ledgerEntries": 8496,
+  "generation": 1419,
+  "nTrials": 8514,
+  "ledgerEntries": 8514,
   "passedAllGates": 0,
   "startedAt": "2026-10-17T09:10:37+00:00",
   "history": [
-   {
-    "generation": 1405,
-    "at": "2026-12-18T02:05:44+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 0.004,
-    "topSharpe": 0.004,
-    "topIC": -0.0097,
-    "topDSR": 0.0001,
-    "pbo": 0.4429,
-    "promoted": false,
-    "families": [
-     "gated",
-     "hgb",
-     "ridge"
-    ]
-   },
-   {
-    "generation": 1406,
-    "at": "2026-12-18T02:06:52+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 2.187,
-    "topSharpe": 2.187,
-    "topIC": 0.0196,
-    "topDSR": 0.0044,
-    "pbo": 0.4714,
-    "promoted": false,
-    "families": [
-     "hgb",
-     "mlp",
-     "ridge"
-    ]
-   },
-   {
-    "generation": 1407,
-    "at": "2026-12-18T02:08:32+00:00",
-    "nEval": 6,
-    "nPassed": 0,
-    "topObjective": 1.665,
-    "topSharpe": 1.665,
-    "topIC": 0.0134,
-    "topDSR": 0.0021,
-    "pbo": 0.1143,
-    "promoted": false,
-    "families": [
-     "et",
-     "gated",
-     "hgb",
-     "mlp"
-    ]
-   },
    {
     "generation": 1408,
     "at": "2026-12-18T08:04:09+00:00",
@@ -220,6 +168,57 @@
      "gated",
      "ridge"
     ]
+   },
+   {
+    "generation": 1417,
+    "at": "2026-12-18T23:34:45+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 5.769,
+    "topSharpe": 5.769,
+    "topIC": -0.0097,
+    "topDSR": 0.0146,
+    "pbo": 0.1,
+    "promoted": false,
+    "families": [
+     "et",
+     "gated",
+     "hgb",
+     "mlp"
+    ]
+   },
+   {
+    "generation": 1418,
+    "at": "2026-12-18T23:36:34+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 1.241,
+    "topSharpe": 1.241,
+    "topIC": -0.0038,
+    "topDSR": 0.0009,
+    "pbo": 0.2857,
+    "promoted": false,
+    "families": [
+     "gated",
+     "hgb"
+    ]
+   },
+   {
+    "generation": 1419,
+    "at": "2026-12-18T23:38:06+00:00",
+    "nEval": 6,
+    "nPassed": 0,
+    "topObjective": 1.914,
+    "topSharpe": 1.914,
+    "topIC": 0.0054,
+    "topDSR": 0.0023,
+    "pbo": 0.3571,
+    "promoted": false,
+    "families": [
+     "et",
+     "gated",
+     "hgb"
+    ]
    }
   ]
  },
@@ -238,6 +237,27 @@
   "minDownBp": -20.0
  },
  "leaderboard": [
+  {
+   "generation": 1417,
+   "family": "mlp",
+   "featureBatch": "fut",
+   "holding": 8,
+   "topFrac": 0.1,
+   "costTier": "maker",
+   "icXS": -0.0097,
+   "icNWt": -1.88,
+   "netMeanBp": 37.965,
+   "grossMeanBp": 37.992,
+   "netSharpe": 5.769,
+   "dsr": 0.0146,
+   "mktBeta": 1.015,
+   "passed": false,
+   "reasons": [
+    "XS IC -0.0097 < 0.015",
+    "IC NW t -1.88 < 2.0",
+    "净收益 NW t 1.672 < 2.0"
+   ]
+  },
   {
    "generation": 1257,
    "family": "mlp",
@@ -422,27 +442,6 @@
     "XS IC 0.004 < 0.015",
     "IC NW t 0.64 < 2.0",
     "Deflated Sharpe 0.0367 < 0.95"
-   ]
-  },
-  {
-   "generation": 577,
-   "family": "mlp",
-   "featureBatch": "fut",
-   "holding": 4,
-   "topFrac": 1.0,
-   "costTier": "taker",
-   "icXS": -0.0097,
-   "icNWt": -1.88,
-   "netMeanBp": 10.671,
-   "grossMeanBp": 10.785,
-   "netSharpe": 3.952,
-   "dsr": 0.0066,
-   "mktBeta": 1.0,
-   "passed": false,
-   "reasons": [
-    "XS IC -0.0097 < 0.015",
-    "IC NW t -1.88 < 2.0",
-    "净收益 NW t 1.032 < 2.0"
    ]
   }
  ],
