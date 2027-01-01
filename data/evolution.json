@@ -1,240 +1,5 @@
 [
  {
-  "version": 29,
-  "trainedAt": "2026-10-18T11:47:22+00:00",
-  "symbols": 149,
-  "samples": 525268,
-  "fwdSet": [
-   2,
-   4,
-   8
-  ],
-  "weights": {
-   "trend": 0.089,
-   "momentum": -0.0683,
-   "meanRev": 0.1274,
-   "volume": -0.2206,
-   "volatility": -0.0882,
-   "position": -0.2437,
-   "htf": 0.0186,
-   "futures": 0.1442
-  },
-  "factorIC": {
-   "trend": -0.0412,
-   "momentum": 0.0412,
-   "meanRev": 0.0509,
-   "volume": -0.0225,
-   "volatility": -0.0175,
-   "position": 0.0113,
-   "htf": -0.0006,
-   "futures": 0.0103
-  },
-  "icInSample": 0.0467,
-  "icOOS": 0.0351,
-  "icXS": 0.0263,
-  "icXSRaw4": 0.0253,
-  "nwT": 4.09,
-  "icPerSym": 0.04,
-  "icPerSymMedian": 0.0341,
-  "icDecay": {
-   "1": 0.0327,
-   "2": 0.0326,
-   "4": 0.0207,
-   "8": 0.012,
-   "12": -0.0016,
-   "24": 0.0217
-  },
-  "gapInOut": 0.0115,
-  "randIC": {
-   "mean": -0.0011,
-   "std": 0.0272,
-   "percentile": 0.875
-  },
-  "lsSpread": 0.034582,
-  "lsSharpeOOS": 0.51,
-  "dcor": {
-   "trend": {
-    "dcor": 0.1023,
-    "p": 0.016
-   },
-   "momentum": {
-    "dcor": 0.0659,
-    "p": 0.016
-   },
-   "meanRev": {
-    "dcor": 0.0976,
-    "p": 0.016
-   },
-   "volume": {
-    "dcor": 0.0633,
-    "p": 0.016
-   },
-   "volatility": {
-    "dcor": 0.0576,
-    "p": 0.016
-   },
-   "position": {
-    "dcor": 0.0605,
-    "p": 0.016
-   },
-   "htf": {
-    "dcor": 0.0329,
-    "p": 0.311
-   },
-   "futures": {
-    "dcor": 0.0571,
-    "p": 0.033
-   },
-   "_composite": {
-    "dcor": 0.0458,
-    "p": 0.148
-   }
-  },
-  "conditionalIC": {
-   "byAdx": {
-    "低": 0.0267,
-    "中": 0.0326,
-    "高": 0.0447
-   },
-   "byVol": {
-    "低": 0.0263,
-    "中": 0.0409,
-    "高": 0.0377
-   },
-   "byFunding": {
-    "低": 0.034,
-    "高": 0.0316
-   }
-  },
-  "segments": {
-   "size:large": {
-    "icXS": -0.0139,
-    "nwT": -1.1,
-    "n": 72606,
-    "symbols": 30,
-    "good": false,
-    "flipped": false,
-    "modelType": "ridge"
-   },
-   "size:mid": {
-    "icXS": 0.0315,
-    "nwT": 3.6,
-    "n": 139308,
-    "symbols": 59,
-    "good": true,
-    "flipped": false,
-    "modelType": "ridge"
-   },
-   "size:small": {
-    "icXS": 0.0442,
-    "nwT": 5.57,
-    "n": 149436,
-    "symbols": 60,
-    "good": true,
-    "flipped": false,
-    "modelType": "ridge"
-   },
-   "cat:defi": {
-    "icXS": -0.0281,
-    "nwT": -1.95,
-    "n": 40359,
-    "symbols": 16,
-    "good": false,
-    "flipped": false,
-    "modelType": "ridge"
-   },
-   "cat:l1": {
-    "icXS": -0.0133,
-    "nwT": -1.04,
-    "n": 67600,
-    "symbols": 26,
-    "good": false,
-    "flipped": false,
-    "modelType": "ridge"
-   },
-   "cat:other": {
-    "icXS": 0.029,
-    "nwT": 3.38,
-    "n": 190991,
-    "symbols": 83,
-    "good": true,
-    "flipped": false,
-    "modelType": "ridge"
-   }
-  },
-  "etExperiments": {
-   "global": {
-    "ridge": 0.0333,
-    "et": 0.0382,
-    "distilled": 0.0416,
-    "folds": 5,
-    "improvement": 0.0049,
-    "adopted": false
-   },
-   "size:large": {
-    "ridge": -0.0072,
-    "et": -0.0079,
-    "distilled": -0.008,
-    "folds": 5,
-    "improvement": -0.0007,
-    "adopted": false
-   },
-   "size:mid": {
-    "ridge": 0.0436,
-    "et": 0.045,
-    "distilled": 0.0479,
-    "folds": 5,
-    "improvement": 0.0014,
-    "adopted": false
-   },
-   "size:small": {
-    "ridge": 0.0473,
-    "et": 0.0543,
-    "distilled": 0.0571,
-    "folds": 5,
-    "improvement": 0.007,
-    "adopted": false
-   },
-   "cat:defi": {
-    "ridge": -0.0011,
-    "et": 0.0025,
-    "distilled": -0.0045,
-    "folds": 5,
-    "improvement": 0.0036,
-    "adopted": false
-   },
-   "cat:l1": {
-    "ridge": -0.0024,
-    "et": -0.0047,
-    "distilled": -0.0047,
-    "folds": 5,
-    "improvement": -0.0023,
-    "adopted": false
-   },
-   "cat:other": {
-    "ridge": 0.0415,
-    "et": 0.0491,
-    "distilled": 0.052,
-    "folds": 5,
-    "improvement": 0.0076,
-    "adopted": false
-   }
-  },
-  "coinModels": {
-   "adopted": 33,
-   "icMean": 0.1313
-  },
-  "accepted": true,
-  "rejectReason": "",
-  "alpha": 0.6,
-  "tracker": {
-   "n": 0,
-   "icNew": null,
-   "icPrev": null,
-   "gate": "skipped(<30样本)"
-  }
- },
- {
   "version": 30,
   "trainedAt": "2026-10-18T16:21:41+00:00",
   "symbols": 149,
@@ -63157,6 +62922,338 @@
    "hgb": 40,
    "validationMode": "purged-prequential-nested-blend-v1",
    "icMean": 0.0354
+  },
+  "accepted": true,
+  "rejectReason": "",
+  "alpha": 0.6,
+  "tracker": {
+   "n": 0,
+   "icNew": null,
+   "icPrev": null,
+   "gate": "skipped(<30样本)"
+  }
+ },
+ {
+  "version": 201,
+  "trainedAt": "2027-01-01T21:10:37+00:00",
+  "engine": "ridge-v9-funding-dynamics-offset-prequential",
+  "featureSet": {
+   "fundingDynamics": true,
+   "fundingEventWindow": 90,
+   "microstructure": false
+  },
+  "symbols": 400,
+  "samples": 1485023,
+  "fwdSet": [
+   2,
+   4,
+   8
+  ],
+  "weights": {
+   "trend": 0.0786,
+   "momentum": 0.0728,
+   "meanRev": 0.1999,
+   "volume": -0.1675,
+   "volatility": -0.0283,
+   "position": -0.1416,
+   "htf": 0.0237,
+   "futures": -0.2876
+  },
+  "factorIC": {
+   "trend": -0.0297,
+   "momentum": 0.0315,
+   "meanRev": 0.0328,
+   "volume": -0.0294,
+   "volatility": -0.0227,
+   "position": -0.0036,
+   "htf": 0.0199,
+   "futures": 0.0038
+  },
+  "icInSample": 0.0662,
+  "icOOS": 0.0368,
+  "icXS": 0.0434,
+  "icXSRaw4": 0.0436,
+  "nwT": 5.88,
+  "icPerSym": 0.0458,
+  "icPerSymMedian": 0.045,
+  "icDecay": {
+   "1": 0.0236,
+   "2": 0.0219,
+   "4": 0.0291,
+   "8": 0.0238,
+   "12": 0.0085,
+   "24": 0.0075
+  },
+  "gapInOut": 0.0294,
+  "randIC": {
+   "mean": -0.0005,
+   "std": 0.0207,
+   "percentile": 1.0
+  },
+  "lsSpread": 0.088417,
+  "lsSharpeOOS": 1.4,
+  "dcor": {
+   "trend": {
+    "dcor": 0.0747,
+    "p": 0.016
+   },
+   "momentum": {
+    "dcor": 0.0571,
+    "p": 0.016
+   },
+   "meanRev": {
+    "dcor": 0.0578,
+    "p": 0.016
+   },
+   "volume": {
+    "dcor": 0.0696,
+    "p": 0.016
+   },
+   "volatility": {
+    "dcor": 0.0379,
+    "p": 0.23
+   },
+   "position": {
+    "dcor": 0.0445,
+    "p": 0.016
+   },
+   "htf": {
+    "dcor": 0.0467,
+    "p": 0.098
+   },
+   "futures": {
+    "dcor": 0.0499,
+    "p": 0.033
+   },
+   "_composite": {
+    "dcor": 0.0594,
+    "p": 0.016
+   }
+  },
+  "conditionalIC": {
+   "byAdx": {
+    "低": 0.0151,
+    "中": 0.0266,
+    "高": 0.0665
+   },
+   "byVol": {
+    "低": 0.0408,
+    "中": 0.0447,
+    "高": 0.0273
+   },
+   "byFunding": {
+    "低": 0.0506,
+    "中": 0.0212,
+    "高": 0.0528
+   }
+  },
+  "segments": {
+   "size:large": {
+    "icXS": -0.0193,
+    "nwT": -1.77,
+    "n": 76870,
+    "symbols": 30,
+    "good": false,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "size:mid": {
+    "icXS": 0.04,
+    "nwT": 4.26,
+    "n": 149337,
+    "symbols": 60,
+    "good": true,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "size:small": {
+    "icXS": 0.0461,
+    "nwT": 6.42,
+    "n": 796302,
+    "symbols": 310,
+    "good": true,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "cat:ai": {
+    "icXS": 0.0008,
+    "nwT": 0.05,
+    "n": 23400,
+    "symbols": 9,
+    "good": false,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "cat:defi": {
+    "icXS": 0.034,
+    "nwT": 2.77,
+    "n": 67600,
+    "symbols": 26,
+    "good": true,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "cat:gaming": {
+    "icXS": 0.0358,
+    "nwT": 2.13,
+    "n": 31200,
+    "symbols": 12,
+    "good": true,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "cat:infra": {
+    "icXS": 0.0187,
+    "nwT": 1.19,
+    "n": 26000,
+    "symbols": 10,
+    "good": false,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "cat:l1": {
+    "icXS": -0.022,
+    "nwT": -2.02,
+    "n": 78000,
+    "symbols": 30,
+    "good": true,
+    "flipped": true,
+    "modelType": "ridge"
+   },
+   "cat:l2": {
+    "icXS": 0.0463,
+    "nwT": 2.46,
+    "n": 20800,
+    "symbols": 8,
+    "good": true,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "cat:meme": {
+    "icXS": 0.035,
+    "nwT": 2.31,
+    "n": 39000,
+    "symbols": 15,
+    "good": true,
+    "flipped": false,
+    "modelType": "ridge"
+   },
+   "cat:other": {
+    "icXS": 0.046,
+    "nwT": 5.71,
+    "n": 731309,
+    "symbols": 288,
+    "good": true,
+    "flipped": false,
+    "modelType": "ridge"
+   }
+  },
+  "etExperiments": {
+   "global": {
+    "ridge": 0.0615,
+    "et": 0.0595,
+    "distilled": 0.064,
+    "folds": 3,
+    "improvement": -0.002,
+    "adopted": false
+   },
+   "size:large": {
+    "ridge": -0.0156,
+    "et": -0.0077,
+    "distilled": -0.0135,
+    "folds": 3,
+    "improvement": 0.0079,
+    "adopted": false
+   },
+   "size:mid": {
+    "ridge": 0.0371,
+    "et": 0.0431,
+    "distilled": 0.0426,
+    "folds": 3,
+    "improvement": 0.006,
+    "adopted": false
+   },
+   "size:small": {
+    "ridge": 0.0593,
+    "et": 0.0611,
+    "distilled": 0.062,
+    "folds": 3,
+    "improvement": 0.0018,
+    "adopted": false
+   },
+   "cat:ai": {
+    "ridge": 0.0241,
+    "et": 0.025,
+    "distilled": 0.0365,
+    "folds": 3,
+    "improvement": 0.0009,
+    "adopted": false
+   },
+   "cat:defi": {
+    "ridge": 0.0156,
+    "et": 0.0179,
+    "distilled": 0.0215,
+    "folds": 3,
+    "improvement": 0.0023,
+    "adopted": false
+   },
+   "cat:gaming": {
+    "ridge": 0.0376,
+    "et": 0.0322,
+    "distilled": 0.0507,
+    "folds": 3,
+    "improvement": -0.0054,
+    "adopted": false
+   },
+   "cat:infra": {
+    "ridge": 0.0457,
+    "et": 0.0445,
+    "distilled": 0.0507,
+    "folds": 3,
+    "improvement": -0.0012,
+    "adopted": false
+   },
+   "cat:l1": {
+    "ridge": 0.0021,
+    "et": 0.0142,
+    "distilled": 0.0059,
+    "folds": 3,
+    "improvement": 0.0121,
+    "adopted": false
+   },
+   "cat:l2": {
+    "ridge": 0.0487,
+    "et": 0.029,
+    "distilled": 0.0546,
+    "folds": 3,
+    "improvement": -0.0197,
+    "adopted": false
+   },
+   "cat:meme": {
+    "ridge": 0.0469,
+    "et": 0.051,
+    "distilled": 0.0589,
+    "folds": 3,
+    "improvement": 0.0041,
+    "adopted": false
+   },
+   "cat:other": {
+    "ridge": 0.0637,
+    "et": 0.0625,
+    "distilled": 0.0652,
+    "folds": 3,
+    "improvement": -0.0012,
+    "adopted": false
+   }
+  },
+  "coinModels": {
+   "covered": 400,
+   "adopted": 79,
+   "shadow": 316,
+   "warmup": 5,
+   "hgb": 34,
+   "validationMode": "purged-prequential-nested-blend-v1",
+   "icMean": 0.0379
   },
   "accepted": true,
   "rejectReason": "",
